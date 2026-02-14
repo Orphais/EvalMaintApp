@@ -24,7 +24,12 @@ Pour lancer les tests : - executer : deno test
 
 # Structure
 
-Code source : /src
-Classes : /src/class
-Classes de Tests : /src/test
-Main : /src/main.ts
+├── README.md
+├── TMA.md
+└── src/ -- CODE SOURCE
+├── main.ts
+├── class/ -- CLASSES DE L'APP
+│ ├── Bibliotheque.ts
+│ └── Livre.ts
+└── test/ -- CLASSES DE TESTS
+└── Bibliotheque.test.ts
